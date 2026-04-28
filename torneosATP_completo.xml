@@ -1,1 +1,95 @@
- 
+<?xml version="1.0" encoding="UTF-8"?>
+<torneosATP xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="torneosATP.xsd">
+    <torneo>
+        <nombre>El Torneazo</nombre>
+        <fechaIni>2025-05-25</fechaIni>
+        <fechaFin>2025-06-08</fechaFin>
+        <puntosATP>
+            <ronda puntos="60">cuartos</ronda>
+            <ronda puntos="100">semis</ronda>
+            <ronda puntos="180">ganador</ronda>
+        </puntosATP>
+        <cuadro>
+            <cruce numero="1">
+                <jugador nombre="Oleh" rankingTorneo="1"></jugador>
+                <jugador nombre="Diego" rankingTorneo="2"></jugador>
+            </cruce>
+			<cruce numero="2">
+                <jugador nombre="Oleh" rankingTorneo="1"></jugador>
+                <jugador nombre="Diego" rankingTorneo="2"></jugador>
+            </cruce>
+        </cuadro>
+        <partidos>
+            <partido>
+                <tipo>individual masculino</tipo>
+                <jugadores>
+                    <lado1>
+                        <jugador nombre="Nadal" rankingTorneo="1"></jugador>
+                    </lado1>
+                    <lado2>
+                        <jugador nombre="Djokovic" rankingTorneo="2"></jugador>
+                    </lado2>
+                </jugadores>
+                <resultado>
+                    <set numero="1">
+                        <juegos lado1="6" lado2="4"></juegos>
+                    </set>
+                </resultado>
+            </partido>
+			<partido>
+                <tipo>individual femenino</tipo>
+                <jugadores>
+                    <lado1>
+                        <jugador nombre="Marta" rankingTorneo="10"></jugador>
+                    </lado1>
+                    <lado2>
+                        <jugador nombre="Antonia" rankingTorneo="4"></jugador>
+                    </lado2>
+                </jugadores>
+                <resultado>
+                    <set numero="1">
+                        <juegos lado1="6" lado2="4"></juegos>
+                    </set>
+                </resultado>
+            </partido>
+        </partidos>
+    </torneo>
+	 <torneo>
+        <nombre>El Torneazo</nombre>
+        <fechaIni>2025-05-25</fechaIni>
+        <fechaFin>2025-06-08</fechaFin>
+        <puntosATP>
+            <ronda puntos="45">cuartos</ronda>
+            <ronda puntos="120">semis</ronda>
+            <ronda puntos="200">ganador</ronda>
+        </puntosATP>
+        <cuadro>
+            <cruce numero="3">
+                <jugador nombre="Eva" rankingTorneo="5"></jugador>
+                <jugador nombre="Antonio" rankingTorneo="4"></jugador>
+            </cruce>
+			<cruce numero="4">
+                <jugador nombre="Oleh" rankingTorneo="1"></jugador>
+                <jugador nombre="Diego" rankingTorneo="2"></jugador>
+            </cruce>
+        </cuadro>
+        <partidos>
+            <partido>
+                <tipo>individual masculino</tipo>
+                <jugadores>
+                    <lado1>
+                        <jugador nombre="Nadal" rankingTorneo="1"></jugador>
+                    </lado1>
+                    <lado2>
+                        <jugador nombre="Arabe" rankingTorneo="2"></jugador>
+                    </lado2>
+                </jugadores>
+                <resultado>
+                    <set numero="1">
+                        <juegos lado1="6" lado2="4"></juegos>
+                    </set>
+                </resultado>
+            </partido>
+        </partidos>
+    </torneo>
+</torneosATP>
