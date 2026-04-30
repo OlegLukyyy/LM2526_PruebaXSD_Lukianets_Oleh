@@ -16,7 +16,7 @@
             </cruce>
         </cuadro>
         <partidos>
-            <partido>
+            <partido estado="en juego">
                 <tipo>individual masculino</tipo>
                 <jugadores>
                     <lado1>
